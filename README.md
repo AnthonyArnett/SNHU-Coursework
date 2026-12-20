@@ -4,64 +4,88 @@
 
 # 🎓 SNHU Coursework Portfolio
 
-A collection of projects and assignments from my B.S. in Computer Science program at Southern New Hampshire University, with a concentration in Software Engineering.
+A collection of projects and assignments completed throughout my B.S. in Computer Science program at Southern New Hampshire University, with a concentration in Software Engineering.
 
-I use this repository to keep my coursework organized and have something to look back on as I continue learning and working on other projects.
+I created this repository to document my progress throughout the program and give myself something to look back on as I continue developing my skills as a software engineer. It includes everything from some of my earlier programming assignments to more involved projects in mobile development, computer graphics, embedded systems, and artificial intelligence.
 
 ## Degree Information
 
 - **University:** Southern New Hampshire University
-- **Degree:** B.S. Computer Science (Software Engineering concentration)
+- **Degree:** Bachelor of Science in Computer Science
+- **Concentration:** Software Engineering
 - **GPA:** 3.8 / 4.0
+- **Expected Graduation:** 2027
 
 ## Coursework
+
+Each course folder contains a selection of source code, project files, documentation, and personal reflections.
 
 ### Completed
 
 - **[CS-210 — Programming Languages](./CS-210-Programming-Languages/)**
-  Comparative study of language paradigms with hands-on projects in C++ and Python, covering memory management, scripting vs. compiled workflows, and language design tradeoffs.
+  Developed applications using C++ and Python while exploring object-oriented programming, memory management, file handling, and the advantages and limitations of different programming languages.
 
 - **[CS-230 — Operating Platforms](./CS-230-Operating-Platforms/)**
-  Exploration of operating systems and computer architecture with emphasis on Linux and Windows environments, process management, file systems, and deployment considerations.
+  Evaluated operating systems, software architectures, and deployment environments to develop recommendations for a cross-platform software application.
 
 - **[CS-250 — Software Development Lifecycle](./CS-250-Software-Dev-Lifecycle/)**
-  End-to-end software development in an Agile setting, including requirements gathering, UML modeling, iterative implementation, testing, and retrospectives.
+  Applied Agile and Scrum methodologies throughout the software development lifecycle, including requirements gathering, user stories, sprint planning, testing, and retrospectives.
 
-- **[CS-255 — System Analysis & Design](./CS-255-System-Analysis-And-Design/)**
-  Analysis and modeling of business systems using UML. Includes use cases, activity diagrams, class diagrams, and sequence diagrams to drive software design decisions.
+- **[CS-255 — System Analysis and Design](./CS-255-System-Analysis-And-Design/)**
+  Translated business requirements into functional and technical specifications using UML diagrams, process models, and system design documentation.
 
-- **[CS-300 — Data Structures & Algorithms](./CS-300-DSA-Analysis-And-Design/)**
-  Design and analysis of data structures and algorithms with focus on performance, efficiency, and problem-solving strategies.
+- **[CS-300 — Data Structures and Algorithms](./CS-300-DSA-Analysis-And-Design/)**
+  Implemented and evaluated data structures and algorithms in C++, comparing their runtime complexity, memory requirements, and suitability for different applications.
 
 - **[CS-305 — Software Security](./CS-305-Software-Security/)**
-  Secure software design principles, common vulnerabilities, threat modeling, risk mitigation, and secure coding practices.
+  Explored secure software development practices, vulnerability assessments, dependency analysis, encryption, and techniques for protecting application data.
 
-- **[CS-320 — Software Testing](./CS-320-Software-Test-Automation-QA/)**
-  Principles of software testing, automated test frameworks, quality assurance practices, and test-driven development.
+- **[CS-320 — Software Testing, Automation, and Quality Assurance](./CS-320-Software-Test-Automation-QA/)**
+  Developed automated unit tests using Java and JUnit to verify application functionality, validate requirements, and identify potential defects.
 
-- **[CS-330 — Computer Graphics and Visualization](./CS-330-Computer-Graphics-Visualization/)**
-  Development of interactive 3D graphics applications using C++ and OpenGL. Topics included transformations, textures, lighting models, camera systems, and real-time rendering. Final project involved recreating a real-world desk setup as a navigable 3D scene.
+- **[CS-330 — Computational Graphics and Visualization](./CS-330-Computer-Graphics-Visualization/)**
+  Recreated a real-world desk setup as an interactive 3D scene using C++ and OpenGL. Implemented textures, lighting, object transformations, camera movement, and perspective controls.
 
 - **[CS-340 — Client/Server Development](./CS-340-ClientServer-Development/)**
-  Development of database-driven applications using Python, MongoDB, PyMongo, CRUD modules, advanced queries, aggregation pipelines, and interactive dashboards.
+  Developed a database-driven dashboard using Python, MongoDB, and PyMongo, incorporating reusable CRUD operations, interactive data visualizations, and filtering functionality.
 
-- **[CS-350 — Emerging Systems Architecture and Technologies](./CS-350-EmbeddedSystems/)**
-  Developed embedded systems using a Raspberry Pi and Python, including temperature monitoring and a thermostat prototype with sensors, GPIO controls, LCD output, and serial communication.
+- **[CS-350 — Emerging Systems Architectures and Technologies](./CS-350-EmbeddedSystems/)**
+  Developed embedded applications using a Raspberry Pi and Python, including a working thermostat prototype with temperature sensors, GPIO controls, LCD output, and serial communication.
 
 - **[CS-360 — Mobile Architecture and Programming](./CS-360-Mobile-App-Development/)**
-  Developed an Android weight-tracking application using Java and SQLite, with user authentication, weight history, goal management, and SMS notifications.
+  Developed an Android weight-tracking application using Java and SQLite, incorporating user authentication, weight history, goal management, and SMS notifications.
+
+- **[CS-370 — Current and Emerging Trends in Computer Science](./CS-370-Current-Emerging-Trends/)**
+  Developed an intelligent agent using Python, TensorFlow, and deep Q-learning to navigate a maze and locate treasure. Also explored neural networks, reinforcement learning, algorithmic bias, data privacy, and the ethical implications of artificial intelligence.
 
 - **IT-212 — Introduction to Computer Networks**
-  Networking fundamentals including network architectures, protocols, addressing, hardware, security, and designing network solutions based on business requirements.
+  Explored network architectures, communication protocols, IP addressing, networking hardware, and security while designing network solutions based on business requirements.
 
-Each course folder typically contains some combination of source code, project files, documentation, and reflections.
+- **IT-215 — Artificial Intelligence Literacy**
+  Explored generative AI, prompt engineering, human-AI collaboration, and responsible AI use. Developed an AI implementation proposal for an independent restaurant focusing on menu planning, employee scheduling, and marketing.
+
+## Technologies
+
+| Category                      | Technologies                                                   |
+| ----------------------------- | -------------------------------------------------------------- |
+| Programming Languages         | C++, Java, Python, SQL                                         |
+| Databases                     | MongoDB, SQLite                                                |
+| Artificial Intelligence       | TensorFlow, Keras, NumPy                                       |
+| Computer Graphics             | OpenGL, GLSL                                                   |
+| Mobile Development            | Android Studio, Android SDK                                    |
+| Embedded Systems              | Raspberry Pi, GPIO, I2C                                        |
+| Testing and Quality Assurance | JUnit, OWASP Dependency-Check                                  |
+| Development Tools             | Git, GitHub, Visual Studio, VS Code, Eclipse, Jupyter Notebook |
+| Design and Methodologies      | UML, Agile, Scrum, Object-Oriented Programming                 |
 
 ## Academic Integrity
 
-This repository is public for reference and portfolio purposes. If you're another student, please don't copy and submit this work as your own.
+This repository is publicly available for portfolio and reference purposes. If you're another student working through the same program, you're welcome to look through my work to see how I approached a particular problem. Please don't copy or submit any of it as your own.
 
 ## Contact
 
-**Email:** anthonyarnett2@snhu.edu
-**LinkedIn:** [linkedin.com/in/anthonyarnett1](https://www.linkedin.com/in/anthonyarnett1)
-**Website:** [anthonyarnett.com](https://anthonyarnett.com)
+**Anthony Arnett**
+
+- **Email:** [anthonyarnett2@snhu.edu](mailto:anthonyarnett2@snhu.edu)
+- **LinkedIn:** [linkedin.com/in/anthonyarnett1](https://www.linkedin.com/in/anthonyarnett1)
+- **Website:** [anthonyarnett.com](https://anthonyarnett.com)
